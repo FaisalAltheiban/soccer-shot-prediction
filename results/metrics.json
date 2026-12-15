@@ -1,0 +1,71 @@
+{
+  "features": [
+    "start_x",
+    "start_y",
+    "dist_to_goal",
+    "angle_to_goal",
+    "start_minute",
+    "period",
+    "play_pattern"
+  ],
+  "n_possessions": {
+    "train": 6497,
+    "validation": 1498,
+    "test": 1305
+  },
+  "shot_rate": {
+    "train": 0.1227,
+    "validation": 0.1208,
+    "test": 0.1195
+  },
+  "validation": {
+    "majority_baseline": {
+      "pr_auc": 0.1208,
+      "roc_auc": 0.5,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.8792,
+      "threshold": 0.5
+    },
+    "logistic_regression": {
+      "pr_auc": 0.2835,
+      "roc_auc": 0.6671,
+      "f1": 0.3626,
+      "precision": 0.3607,
+      "recall": 0.3646,
+      "accuracy": 0.8451,
+      "threshold": 0.6733
+    },
+    "random_forest": {
+      "pr_auc": 0.2751,
+      "roc_auc": 0.6665,
+      "f1": 0.3378,
+      "precision": 0.2825,
+      "recall": 0.4199,
+      "accuracy": 0.8011,
+      "threshold": 0.5766
+    }
+  },
+  "chosen_model": "logistic_regression",
+  "test": {
+    "logistic_regression": {
+      "pr_auc": 0.266,
+      "roc_auc": 0.6761,
+      "f1": 0.3141,
+      "precision": 0.3141,
+      "recall": 0.3141,
+      "accuracy": 0.836,
+      "threshold": 0.6733
+    },
+    "majority_baseline": {
+      "pr_auc": 0.1195,
+      "roc_auc": 0.5,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.8805,
+      "threshold": 0.5
+    }
+  }
+}

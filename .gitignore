@@ -1,0 +1,15 @@
+# Local dataset files
+/data/raw/
+/data/processed/train/*
+/data/processed/validation/*
+/data/processed/test/*
+
+# Keep directory placeholders
+!/data/processed/train/.gitkeep
+!/data/processed/validation/.gitkeep
+!/data/processed/test/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+.idea/
